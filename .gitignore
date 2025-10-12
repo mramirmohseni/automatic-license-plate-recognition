@@ -1,1 +1,11 @@
+# Jupyter notebook for working with git in google colab
 git.ipynb
+
+# Model weights
+weights/
+
+# MacOS files
+.DS_Store
+
+# YOLOv7 repository
+yolov7/
