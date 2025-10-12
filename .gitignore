@@ -9,3 +9,6 @@ weights/
 
 # YOLOv7 repository
 yolov7/
+
+# Test images
+test-images/
