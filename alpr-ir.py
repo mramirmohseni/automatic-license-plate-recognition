@@ -19,12 +19,13 @@ from copy import deepcopy
 import easyocr
 
 
-images_n_vids_path = "../test-images"
-image_path = os.path.join(images_n_vids_path, "car1.jpg")
+images_n_vids_path = ROOT / "test-images"
+image_path = images_n_vids_path / "car1.jpg" 
 # video_path = os.path.join(images_n_vids_path, "test_video_short.mp4")
 
-savepath = "sidebar"
-weights = 'weights/best.pt'
+savepath = ROOT / "sidebar"
+os.makedirs(savepath, exist_ok=True)
+weights = ROOT / "weights" / "best.pt"
 device_id = 'cpu'
 image_size = 640
 trace = True
@@ -351,7 +352,7 @@ detected_plate_image = get_plates_from_image(plate_image)
 cv.imwrite(os.path.join(savepath, "detected_plate.png"), detected_plate_image)
 cv.imshow("detected_plate_image",detected_plate_image)
 cv.waitKey(0)
-cv.destroyAllWindows
+cv.destroyAllWindows()
 
 # detected_plate_image = get_plates_from_video(video_path)
 
