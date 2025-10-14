@@ -12,3 +12,6 @@ yolov7/
 
 # Test images
 test-images/
+
+# Traced models (generated artifacts)
+traced_model.pt
