@@ -15,3 +15,6 @@ test-images/
 
 # Traced models (generated artifacts)
 traced_model.pt
+
+# Sidebar (generated images)
+sidebar/
